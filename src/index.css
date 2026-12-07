@@ -1,0 +1,37 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f5f5f4;
+  margin: 0;
+  display: grid;
+  place-items: start center;
+  padding: 3rem 1rem;
+}
+
+.app {
+  width: 100%;
+  max-width: 28rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.1);
+}
+
+.todo-form { display: flex; gap: 0.5rem; }
+.todo-form input { flex: 1; padding: 0.5rem; }
+
+.filters { display: flex; gap: 0.25rem; margin: 1rem 0; }
+.filters button[aria-pressed='true'] { font-weight: 700; text-decoration: underline; }
+
+.todo-list { list-style: none; padding: 0; margin: 0; }
+.todo { display: flex; justify-content: space-between; align-items: center; padding: 0.4rem 0; }
+.todo.done span { text-decoration: line-through; color: #888; }
+
+footer { display: flex; justify-content: space-between; margin-top: 1rem; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
